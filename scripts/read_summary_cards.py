@@ -14,6 +14,7 @@ import xml.etree.ElementTree as ET
 
 NS = {"s": "http://www.w3.org/2000/svg"}
 NUMBER = r"-?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?"
+TRANSLATE_X = re.compile(rf"translate\(\s*({NUMBER})\s*,\s*0\s*\)")
 TRANSLATE_Y = re.compile(rf"translate\(0,\s*({NUMBER})\)")
 FIRST_ARC = re.compile(
     rf"^M({NUMBER}),({NUMBER})A{NUMBER},{NUMBER},0,[01],1,({NUMBER}),({NUMBER})"
@@ -60,7 +61,13 @@ def y_axis(svg: ET.Element) -> tuple[float, float]:
 
 
 def monthly_counts(svg: ET.Element) -> tuple[tuple[date, int], ...]:
-    month_ticks = [item for item in labels(svg) if re.fullmatch(r"\d{2}/\d{2}", item)]
+    month_ticks = []
+    for tick in svg.findall(".//s:g[@class='tick']", NS):
+        label = tick.find("s:text", NS)
+        offset = TRANSLATE_X.fullmatch(tick.get("transform", ""))
+        if label is not None and offset and re.fullmatch(r"\d{2}/(?:0[1-9]|1[0-2])", label.text or ""):
+            month_ticks.append((label.text, float(offset[1])))
+
     areas = [
         node.get("d", "")
         for node in svg.findall(".//s:path", NS)
@@ -68,20 +75,46 @@ def monthly_counts(svg: ET.Element) -> tuple[tuple[date, int], ...]:
     ]
     if not month_ticks or len(areas) != 1:
         raise ValueError("Missing dates or area path in the contribution chart")
-    upper_curve = areas[0].split("L", 1)[0]
-    # The endpoints of D3's monotone cubic segments are the monthly samples.
-    vertices = [float(command.rsplit(",", 1)[-1]) for command in re.findall(r"[MC]([^MCZ]+)", upper_curve)]
-    if len(vertices) not in (12, 13):
-        raise ValueError("Unexpected number of monthly samples")
-    year, month = map(int, month_ticks[0].split("/"))
+    upper_curve, separator, _ = areas[0].partition("L")
+    # The pinned D3 area emits the upper curve before the line to its baseline.
+    # Only the segment endpoints are samples; the two cubic control points are not.
+    point = rf"{NUMBER},{NUMBER}"
+    if not separator or not re.fullmatch(rf"M{point}(?:C{point},{point},{point})*", upper_curve):
+        raise ValueError("Malformed contribution area path")
+    vertices = [
+        tuple(map(float, command.split(",")[-2:]))
+        for command in re.findall(r"[MC]([^MC]+)", upper_curve)
+    ]
+    # The upstream rolling-year card sometimes includes 14 calendar buckets.
+    if len(vertices) not in (12, 13, 14):
+        raise ValueError(f"Unexpected number of monthly samples: {len(vertices)}")
+
+    year, month = map(int, month_ticks[0][0].split("/"))
     first_month = (2000 + year) * 12 + month - 1
+    dates = [
+        date((first_month + index) // 12, (first_month + index) % 12 + 1, 1)
+        for index in range(len(vertices))
+    ]
+    positions = [x for x, _ in vertices]
+    span = (dates[-1] - dates[0]).days
+    # D3 scaleTime places the monthly points by elapsed days, not by index.
+    if positions[-1] <= 0 or not all(
+        math.isclose(x, positions[-1] * (day - dates[0]).days / span, abs_tol=0.01)
+        for x, day in zip(positions, dates, strict=True)
+    ):
+        raise ValueError("Unexpected month positions in the contribution chart")
+
+    # The pinned template labels every other sample and D3 adds 0.5px to axis ticks.
+    if len(month_ticks) != len(dates[::2]) or not all(
+        label == day.strftime("%y/%m") and math.isclose(tick_x, x + 0.5, abs_tol=0.01)
+        for (label, tick_x), day, x in zip(month_ticks, dates[::2], positions[::2], strict=True)
+    ):
+        raise ValueError("Unexpected month tick labels or positions in the contribution chart")
+
     baseline, units_per_pixel = y_axis(svg)
     return tuple(
-        (
-            date((first_month + index) // 12, (first_month + index) % 12 + 1, 1),
-            max(0, round((baseline - height) * units_per_pixel)),
-        )
-        for index, height in enumerate(vertices)
+        (day, max(0, round((baseline - height) * units_per_pixel)))
+        for day, (_, height) in zip(dates, vertices, strict=True)
     )
 
 
