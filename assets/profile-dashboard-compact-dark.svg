@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="408" height="902" viewBox="0 0 408 902" role="img" aria-labelledby="title description">
 <title id="title">Dogtiti’s GitHub activity and languages</title>
-<desc id="description">9.3k commits, 2.1k pull requests and 12.86k GitHub contributions. Monthly activity, sampled commit hours in UTC+8 and language shares by repository and commit count.</desc>
+<desc id="description">9.4k commits, 2.2k pull requests and 12.97k GitHub contributions. Monthly activity, sampled commit hours in UTC+8 and language shares by repository and commit count.</desc>
 <style>
 text { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
 .numeric { font-family: SFMono-Regular, Consolas, "Liberation Mono", monospace; }
@@ -10,14 +10,14 @@ text { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans
 <rect x="0.00" y="0.00" width="408.00" height="902.00" fill="#202620"/>
 <rect x="0.00" y="0.00" width="408.00" height="463.00" fill="#191e1b"/>
 <text x="20.00" y="42.00" fill="#f7f4eb" font-size="27" font-weight="750" text-anchor="start">GitHub activity</text>
-<text x="20.00" y="64.00" fill="#c9d0c7" font-size="12" font-weight="400" text-anchor="start">Snapshot · 04 Dec 2026</text>
-<text x="20.00" y="110.00" fill="#ff8a6a" font-size="31" font-weight="800" text-anchor="start">9.3k</text>
+<text x="20.00" y="64.00" fill="#c9d0c7" font-size="12" font-weight="400" text-anchor="start">Snapshot · 05 Dec 2026</text>
+<text x="20.00" y="110.00" fill="#ff8a6a" font-size="31" font-weight="800" text-anchor="start">9.4k</text>
 <text x="20.00" y="133.00" fill="#c9d0c7" font-size="13" font-weight="400" text-anchor="start">Commits</text>
 <line x1="142.67" y1="85.00" x2="142.67" y2="134.00" stroke="#485149"/>
-<text x="153.67" y="110.00" fill="#ff8a6a" font-size="31" font-weight="800" text-anchor="start">2.1k</text>
+<text x="153.67" y="110.00" fill="#ff8a6a" font-size="31" font-weight="800" text-anchor="start">2.2k</text>
 <text x="153.67" y="133.00" fill="#c9d0c7" font-size="13" font-weight="400" text-anchor="start">Pull requests</text>
 <line x1="265.33" y1="85.00" x2="265.33" y2="134.00" stroke="#485149"/>
-<text x="276.33" y="110.00" fill="#ff8a6a" font-size="31" font-weight="800" text-anchor="start">12.86k</text>
+<text x="276.33" y="110.00" fill="#ff8a6a" font-size="31" font-weight="800" text-anchor="start">12.97k</text>
 <text x="276.33" y="133.00" fill="#c9d0c7" font-size="13" font-weight="400" text-anchor="start">Contributions</text>
 <line x1="20.00" y1="153.00" x2="388.00" y2="153.00" stroke="#485149"/>
 <text x="20.00" y="181.00" fill="#f7f4eb" font-size="14" font-weight="650" text-anchor="start">Monthly contributions</text>
@@ -40,7 +40,7 @@ text { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans
 <rect x="292.00" y="196.85" width="21.00" height="78.15" fill="#ff8a6a"><title>Sep 2026 · 1,563 contributions</title></rect>
 <rect x="316.00" y="263.25" width="21.00" height="11.75" fill="#c76952"><title>Oct 2026 · 235 contributions</title></rect>
 <rect x="340.00" y="202.55" width="21.00" height="72.45" fill="#c76952"><title>Nov 2026 · 1,449 contributions</title></rect>
-<rect x="364.00" y="256.15" width="21.00" height="18.85" fill="#a67665"><title>Dec 2026 · 377 contributions</title></rect>
+<rect x="364.00" y="250.60" width="21.00" height="24.40" fill="#a67665"><title>Dec 2026 · 488 contributions</title></rect>
 <text x="52.00" y="290.00" fill="#c9d0c7" font-size="10" font-weight="400" text-anchor="start" class="numeric">Nov ’25</text>
 <text x="136.00" y="290.00" fill="#c9d0c7" font-size="10" font-weight="400" text-anchor="middle" class="numeric">Feb</text>
 <text x="208.00" y="290.00" fill="#c9d0c7" font-size="10" font-weight="400" text-anchor="middle" class="numeric">May</text>
@@ -54,26 +54,26 @@ text { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans
 <text x="46.00" y="385.00" fill="#c9d0c7" font-size="10" font-weight="400" text-anchor="end" class="numeric">45</text>
 <line x1="52.00" y1="422.00" x2="388.00" y2="422.00" stroke="#485149"/>
 <text x="46.00" y="425.00" fill="#c9d0c7" font-size="10" font-weight="400" text-anchor="end" class="numeric">0</text>
-<rect x="52.00" y="400.67" width="11.00" height="21.33" fill="#8eab92"><title>00:00 UTC+8 · 24 sampled commits</title></rect>
-<rect x="66.00" y="410.44" width="11.00" height="11.56" fill="#8eab92"><title>01:00 UTC+8 · 13 sampled commits</title></rect>
+<rect x="52.00" y="403.33" width="11.00" height="18.67" fill="#8eab92"><title>00:00 UTC+8 · 21 sampled commits</title></rect>
+<rect x="66.00" y="411.33" width="11.00" height="10.67" fill="#8eab92"><title>01:00 UTC+8 · 12 sampled commits</title></rect>
 <rect x="80.00" y="421.00" width="11.00" height="1.00" fill="#8eab92"><title>02:00 UTC+8 · 1 sampled commits</title></rect>
 <rect x="94.00" y="420.22" width="11.00" height="1.78" fill="#8eab92"><title>03:00 UTC+8 · 2 sampled commits</title></rect>
 <rect x="164.00" y="419.33" width="11.00" height="2.67" fill="#8eab92"><title>08:00 UTC+8 · 3 sampled commits</title></rect>
-<rect x="178.00" y="398.00" width="11.00" height="24.00" fill="#8eab92"><title>09:00 UTC+8 · 27 sampled commits</title></rect>
-<rect x="192.00" y="380.22" width="11.00" height="41.78" fill="#8eab92"><title>10:00 UTC+8 · 47 sampled commits</title></rect>
-<rect x="206.00" y="375.78" width="11.00" height="46.22" fill="#8eab92"><title>11:00 UTC+8 · 52 sampled commits</title></rect>
-<rect x="220.00" y="375.78" width="11.00" height="46.22" fill="#8eab92"><title>12:00 UTC+8 · 52 sampled commits</title></rect>
+<rect x="178.00" y="397.11" width="11.00" height="24.89" fill="#8eab92"><title>09:00 UTC+8 · 28 sampled commits</title></rect>
+<rect x="192.00" y="378.44" width="11.00" height="43.56" fill="#8eab92"><title>10:00 UTC+8 · 49 sampled commits</title></rect>
+<rect x="206.00" y="374.00" width="11.00" height="48.00" fill="#8eab92"><title>11:00 UTC+8 · 54 sampled commits</title></rect>
+<rect x="220.00" y="369.56" width="11.00" height="52.44" fill="#8eab92"><title>12:00 UTC+8 · 59 sampled commits</title></rect>
 <rect x="234.00" y="391.78" width="11.00" height="30.22" fill="#8eab92"><title>13:00 UTC+8 · 34 sampled commits</title></rect>
-<rect x="248.00" y="372.22" width="11.00" height="49.78" fill="#8eab92"><title>14:00 UTC+8 · 56 sampled commits</title></rect>
+<rect x="248.00" y="374.89" width="11.00" height="47.11" fill="#8eab92"><title>14:00 UTC+8 · 53 sampled commits</title></rect>
 <rect x="262.00" y="380.22" width="11.00" height="41.78" fill="#8eab92"><title>15:00 UTC+8 · 47 sampled commits</title></rect>
-<rect x="276.00" y="380.22" width="11.00" height="41.78" fill="#8eab92"><title>16:00 UTC+8 · 47 sampled commits</title></rect>
-<rect x="290.00" y="343.78" width="11.00" height="78.22" fill="#8eab92"><title>17:00 UTC+8 · 88 sampled commits</title></rect>
-<rect x="304.00" y="382.89" width="11.00" height="39.11" fill="#8eab92"><title>18:00 UTC+8 · 44 sampled commits</title></rect>
+<rect x="276.00" y="382.89" width="11.00" height="39.11" fill="#8eab92"><title>16:00 UTC+8 · 44 sampled commits</title></rect>
+<rect x="290.00" y="348.22" width="11.00" height="73.78" fill="#8eab92"><title>17:00 UTC+8 · 83 sampled commits</title></rect>
+<rect x="304.00" y="377.56" width="11.00" height="44.44" fill="#8eab92"><title>18:00 UTC+8 · 50 sampled commits</title></rect>
 <rect x="318.00" y="374.00" width="11.00" height="48.00" fill="#8eab92"><title>19:00 UTC+8 · 54 sampled commits</title></rect>
-<rect x="332.00" y="370.44" width="11.00" height="51.56" fill="#8eab92"><title>20:00 UTC+8 · 58 sampled commits</title></rect>
-<rect x="346.00" y="356.22" width="11.00" height="65.78" fill="#8eab92"><title>21:00 UTC+8 · 74 sampled commits</title></rect>
-<rect x="360.00" y="363.33" width="11.00" height="58.67" fill="#8eab92"><title>22:00 UTC+8 · 66 sampled commits</title></rect>
-<rect x="374.00" y="382.00" width="11.00" height="40.00" fill="#8eab92"><title>23:00 UTC+8 · 45 sampled commits</title></rect>
+<rect x="332.00" y="371.33" width="11.00" height="50.67" fill="#8eab92"><title>20:00 UTC+8 · 57 sampled commits</title></rect>
+<rect x="346.00" y="361.56" width="11.00" height="60.44" fill="#8eab92"><title>21:00 UTC+8 · 68 sampled commits</title></rect>
+<rect x="360.00" y="364.22" width="11.00" height="57.78" fill="#8eab92"><title>22:00 UTC+8 · 65 sampled commits</title></rect>
+<rect x="374.00" y="378.44" width="11.00" height="43.56" fill="#8eab92"><title>23:00 UTC+8 · 49 sampled commits</title></rect>
 <text x="52.00" y="437.00" fill="#c9d0c7" font-size="10" font-weight="400" text-anchor="start" class="numeric">00</text>
 <text x="143.00" y="437.00" fill="#c9d0c7" font-size="10" font-weight="400" text-anchor="middle" class="numeric">06</text>
 <text x="227.00" y="437.00" fill="#c9d0c7" font-size="10" font-weight="400" text-anchor="middle" class="numeric">12</text>
@@ -104,23 +104,23 @@ text { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans
 <text x="20.00" y="718.00" fill="#eef2ec" font-size="15" font-weight="650" text-anchor="start">By commit count</text>
 <text x="20.00" y="745.00" fill="#eef2ec" font-size="14" font-weight="650" text-anchor="start">TypeScript</text>
 <rect x="114.00" y="736.00" width="224.00" height="8.00" fill="#343e35"/>
-<rect x="114.00" y="736.00" width="170.76" height="8.00" fill="#ff8a6a"/>
-<text x="388.00" y="745.00" fill="#bec9c0" font-size="11" font-weight="400" text-anchor="end" class="numeric">76.2%</text>
+<rect x="114.00" y="736.00" width="171.20" height="8.00" fill="#ff8a6a"/>
+<text x="388.00" y="745.00" fill="#bec9c0" font-size="11" font-weight="400" text-anchor="end" class="numeric">76.4%</text>
 <text x="20.00" y="770.00" fill="#eef2ec" font-size="14" font-weight="400" text-anchor="start">Go</text>
 <rect x="114.00" y="761.00" width="224.00" height="8.00" fill="#343e35"/>
-<rect x="114.00" y="761.00" width="31.01" height="8.00" fill="#91a690"/>
-<text x="388.00" y="770.00" fill="#bec9c0" font-size="11" font-weight="400" text-anchor="end" class="numeric">13.8%</text>
+<rect x="114.00" y="761.00" width="30.76" height="8.00" fill="#91a690"/>
+<text x="388.00" y="770.00" fill="#bec9c0" font-size="11" font-weight="400" text-anchor="end" class="numeric">13.7%</text>
 <text x="20.00" y="795.00" fill="#eef2ec" font-size="14" font-weight="400" text-anchor="start">JavaScript</text>
 <rect x="114.00" y="786.00" width="224.00" height="8.00" fill="#343e35"/>
-<rect x="114.00" y="786.00" width="10.82" height="8.00" fill="#91a690"/>
+<rect x="114.00" y="786.00" width="10.73" height="8.00" fill="#91a690"/>
 <text x="388.00" y="795.00" fill="#bec9c0" font-size="11" font-weight="400" text-anchor="end" class="numeric">4.8%</text>
 <text x="20.00" y="820.00" fill="#eef2ec" font-size="14" font-weight="400" text-anchor="start">HTML</text>
 <rect x="114.00" y="811.00" width="224.00" height="8.00" fill="#343e35"/>
-<rect x="114.00" y="811.00" width="6.70" height="8.00" fill="#91a690"/>
+<rect x="114.00" y="811.00" width="6.64" height="8.00" fill="#91a690"/>
 <text x="388.00" y="820.00" fill="#bec9c0" font-size="11" font-weight="400" text-anchor="end" class="numeric">3.0%</text>
 <text x="20.00" y="845.00" fill="#eef2ec" font-size="14" font-weight="400" text-anchor="start">Vue</text>
 <rect x="114.00" y="836.00" width="224.00" height="8.00" fill="#343e35"/>
-<rect x="114.00" y="836.00" width="4.71" height="8.00" fill="#91a690"/>
+<rect x="114.00" y="836.00" width="4.67" height="8.00" fill="#91a690"/>
 <text x="388.00" y="845.00" fill="#bec9c0" font-size="11" font-weight="400" text-anchor="end" class="numeric">2.1%</text>
 <text x="20.00" y="869.00" fill="#bec9c0" font-size="12" font-weight="400" text-anchor="start">Both views use each repository’s primary language.</text>
 <text x="20.00" y="887.00" fill="#bec9c0" font-size="12" font-weight="400" text-anchor="start">Percentages are shares of the languages shown.</text>
