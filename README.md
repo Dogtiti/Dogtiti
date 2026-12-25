@@ -19,6 +19,6 @@ I build AI apps, developer tools, and workflow automation.
 
 - **TypeScript** — I contribute AI chat features to NextChat. [NextChat](https://github.com/ChatGPTNextWeb/NextChat/pull/5786)
 - **Go** — I work on CLI tooling for exporting AI agent skill packages.
-- **JavaScript** — I build DeepSeek Harness plugins for next-prompt suggestions and input history. [dsh-predict](https://github.com/Dogtiti/dsh-predict) · [dsh-input-history](https://github.com/Dogtiti/dsh-input-history)
+- **TypeScript** — I build MCP tooling to delegate tasks from Codex and Claude Code to DeepSeek Harness, track progress, and review results. [**dsh-subagent-bridge**](https://github.com/Dogtiti/dsh-subagent-bridge)
 - **Python** — I use small Python scripts in end-to-end checks of agent skill delivery.
 
